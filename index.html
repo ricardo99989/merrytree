@@ -11,7 +11,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Grand Luxury Tree · 手势控制 3D 圣诞树">
     <meta property="og:description" content="挥挥手就能让这棵粒子圣诞树炸裂成星云，还能把你的照片挂上去。Three.js + MediaPipe，纯前端。">
-    <meta property="og:url" content="https://merrytree.surge.sh/">
+    <meta property="og:url" content="https://ricardo99989.github.io/merrytree/">
         <meta name="twitter:card" content="summary_large_image">
 
     <link rel="stylesheet" href="css/style.css">
@@ -85,6 +85,9 @@
         <div id="status-info">Initializing…</div>
     </div>
 
-    <script type="module" src="js/app.js"></script>
+    <!-- 页面壳走 GitHub Pages（HTML 只有 3.6KB，0.3s），重资源走 jsDelivr（1.4MB/s+）。
+         jsDelivr 会把 .html 301 到 raw.githubusercontent（text/plain），所以 HTML 不能放那边。
+         下面这个 SHA 固定，之后重新上传页面不会影响已发出去的资源地址。 -->
+    <script type="module" src="https://fastly.jsdelivr.net/gh/ricardo99989/merrytree@a92f0b4ad19183c2aa3bc84b6b4d4e09f647b628/js/app.js"></script>
 </body>
 </html>
